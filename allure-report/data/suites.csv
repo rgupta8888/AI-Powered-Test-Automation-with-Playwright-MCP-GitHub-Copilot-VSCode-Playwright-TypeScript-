@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","5388","Search and verify T-shirt","chromium","Fri Nov 21 01:54:42 IST 2025","passed","Fri Nov 21 01:54:47 IST 2025","","searchTshirt.spec.ts","",""
